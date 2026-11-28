@@ -1,0 +1,6 @@
+  - type: stdio
+    name: my-tools
+    cmd: bin/my-tools-mcp
+    args: []
+    timeout: 60
+    description: "Проверка заметок графа проекта на соответствие онтологии ontology.yaml (graph_lint)."
